@@ -142,7 +142,11 @@
             <artifactId>thymeleaf-extras-springsecurity6</artifactId>
         </dependency>
         
-        
+        <!-- 12. Java Mail Sender -->  
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-mail</artifactId>
+        </dependency>
     </dependencies>    
 
     <build>
